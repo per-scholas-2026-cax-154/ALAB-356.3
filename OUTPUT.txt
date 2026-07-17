@@ -1,0 +1,24 @@
+PS C:\Programs\Python\per-scholas-2026-cax-154> & C:/Python314/python.exe c:/Programs/Python/per-scholas-2026-cax-154/ALAB-356.3/bank_test.py
+Account 12345 - Owner: Alice, Balance: $500
+
+Depositing $200...
+Account 12345 - Owner: Alice, Balance: $700
+
+Withdrawing $100...
+Account 12345 - Owner: Alice, Balance: $600
+
+Attempting to withdraw $700 (should raise an exception)...
+Error: Insufficient funds: cannot withdraw $700 from account 12345
+
+Account 67890 - Owner: Bob, Balance: $1000, Interest Rate: 5.0%
+
+Depositing $500...
+Account 67890 - Owner: Bob, Balance: $1500, Interest Rate: 5.0%
+
+Withdrawing $300...
+Account 67890 - Owner: Bob, Balance: $1200, Interest Rate: 5.0%
+
+Applying interest...
+Account 67890 - Owner: Bob, Balance: $1260.0, Interest Rate: 5.0%
+
+PS C:\Programs\Python\per-scholas-2026-cax-154> 
